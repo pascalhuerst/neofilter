@@ -16,7 +16,7 @@ neo-measure = { path = "../neo-measure" }
 atomic_float = "1"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 proptest = "1"
 realfft = "3"
 # Same source as nih-plug's (debug builds install its aborting allocator).
